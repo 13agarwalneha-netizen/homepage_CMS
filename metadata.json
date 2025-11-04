@@ -1,0 +1,5 @@
+{
+  "name": "Product Lifecycle Template Editor",
+  "description": "A web app for Product Managers and Customer Ops to author and edit product lifecycle templates for various products. It features a live preview canvas and a detailed inspector panel for real-time customization.",
+  "requestFramePermissions": []
+}
